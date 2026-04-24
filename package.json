@@ -1,0 +1,18 @@
+{
+  "name": "ftc-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FIRST Tech Challenge assistant via Bytez (bytez.js, DeepSeek-V3)",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "chat": "node chat.js",
+    "web": "node server.js"
+  },
+  "dependencies": {
+    "bytez.js": "^3.0.0"
+  }
+}
